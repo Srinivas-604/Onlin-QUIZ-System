@@ -1,0 +1,10 @@
+What is the capital of France?|Paris|London|Berlin|Madrid|A
+Who developed Java?|Dennis Ritchie|James Gosling|Bjarne Stroustrup|Guido van Rossum|B
+Which keyword is used to inherit a class in Java?|this|import|extends|implement|C
+Which of the following is not a Java keyword?|class|interface|extends|unsigned|D
+Which method is the entry point of a Java program?|start()|main()|run()|init()|B
+Which data type is used to create a variable that should store text?|int|String|char|boolean|B
+Which operator is used to compare two values in Java?|=|==|!=|equals|B
+What is the size of an int variable in Java?|8 bits|16 bits|32 bits|64 bits|C
+Which of the following is a valid declaration of a package in Java?|package java.util;|import java.util;|include java.util;|define java.util;|A
+Which of these is used to handle exceptions in Java?|try-catch|for loop|while loop|if-else|A
